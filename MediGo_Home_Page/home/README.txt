@@ -1,0 +1,1 @@
+MediGo Home Page\nOpen index.html in a browser. Product names, prices, manufacturers, categories and stock are taken from pharmacy_database_side_by_side.xlsx. Product photos are cropped from the exact homepage reference image supplied in the chat, as requested.\n

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediGo | Pharmacy</title><link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">✚</span><span>MediGo</span></a>
+  <label class="top-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search medicines, vitamins, or symptoms..."></label>
+  <div class="top-actions"><span class="delivery"><b>⌖</b> Deliver to: Maadi, Cairo</span><button class="icon-btn" aria-label="Notifications">♧<i></i></button><button class="icon-btn cart-open" aria-label="Cart">🛒<em id="cartCount">0</em></button><div class="avatar">M</div></div>
+</header>
+
+<main class="page">
+  <section class="hero">
+    <div class="hero-copy"><span class="trust-pill">✦ &nbsp; Licensed Pharmacy • 30-Min Express</span>
+      <h1>Medicine at your door in 30<br class="desktop-break"> minutes</h1>
+      <p>Pharmacist-verified medicines &amp; wellness essentials delivered fast. Feeling<br class="desktop-break"> better soon!</p>
+      <a class="primary-light" href="#popular">Shop Medicines <span>→</span></a>
+    </div>
+    <div class="hero-art"><div class="art-orbit"></div><div class="shield">✚</div><div class="heart">♥</div><div class="capsule">●</div><div class="hero-caption"><b>Welcome to MediGo!</b><span>Your health companion</span></div></div>
+  </section>
+
+  <section class="section categories-section">
+    <div class="section-heading"><h2>Categories</h2><a href="#categories" id="viewAll">View all</a></div>
+    <div class="category-list" id="categories"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><h2>Today's Offers</h2><span class="muted">Limited-time savings</span></div>
+    <div class="product-grid offer-grid" id="offers"></div>
+  </section>
+
+  <section class="section" id="popular">
+    <div class="section-heading"><h2>Popular Medicines</h2><span class="muted">Verified by pharmacists</span></div>
+    <div class="product-grid popular-grid" id="popularProducts"></div>
+  </section>
+
+  <section class="prescription">
+    <div class="prescription-icon">▤</div><div><h3>Upload your prescription</h3><p>Snap a photo of your prescription for fast pharmacist verification and doorstep delivery.</p></div>
+    <label class="upload-btn">♧ &nbsp; Upload Prescription<input type="file" id="prescriptionFile" accept="image/*,.pdf" hidden></label>
+  </section>
+
+  <section class="benefits">
+    <article><span>✓</span><div><b>Licensed</b><p>Licensed pharmacy – verified by pharmacists</p></div></article>
+    <article><span>▰</span><div><b>Fast delivery</b><p>30-minute express delivery across Cairo &amp; Giza</p></div></article>
+    <article><span>▣</span><div><b>Secure payment</b><p>Encrypted online checkout &amp; cash on delivery</p></div></article>
+  </section>
+</main>
+
+<footer><div class="footer-top"><a class="brand" href="#"><span class="brand-mark">✚</span><span>MediGo</span></a><nav><a href="#categories">Categories</a><a href="#">Customer Care</a><a href="#">Legal &amp; Licensing</a><a href="#">Support</a></nav></div><p>© 2025 MediGo. Licensed pharmacy – verified by pharmacists. Feeling better soon!</p></footer>
+
+<div class="toast" id="toast" role="status"></div>
+<div class="cart-panel" id="cartPanel"><div class="cart-head"><h3>Your cart</h3><button id="closeCart">×</button></div><div id="cartItems" class="cart-items">Your cart is empty.</div><div class="cart-total" id="cartTotal"></div></div>
+<script src="app.js"></script>
+</body></html>
